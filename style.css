@@ -369,3 +369,8 @@ section:target, li:target, h3:target, .card:target { background: var(--sun-soft)
 .pin.num-pin { width: auto; min-width: 34px; padding: 0 6px 0 3px; border-radius: 999px; gap: 2px; display: inline-flex; align-items: center; font-size: 15px; }
 .pin .num { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--c); color: #fff; font: 800 12px var(--f-body); }
 @media print { .daymap-wrap { display: none; } }
+
+/* Supermarkt-Tabelle */
+.mtable { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.mtable th { text-align: left; color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; padding: 4px 8px; }
+.mtable td { padding: 8px; border-top: 1px dashed var(--line); vertical-align: top; }
