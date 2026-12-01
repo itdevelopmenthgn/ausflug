@@ -13,7 +13,7 @@ TICKETS = [
  ("30", "Kolosseum", "✅", "GEBUCHT: Kolosseum mit Arena, 10:30 Uhr – Ticket auf dem Handy bereithalten."),
  ("30", "Palatin", "✅", "Im Kolosseum-Ticket enthalten (Forum Romanum und Palatin), bitte auf dem Ticket prüfen."),
  ("29", "Ostia Antica", "🎫", "Ticket VOR ORT kaufen: ca. 18 € für Erwachsene, unter 18 meist frei, bar oder mit Karte."),
- ("2", "Kapuzinergruft", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Pünktlich zur Öffnung um 10 Uhr da sein."),
+ ("2", "Santa Maria Immacolata", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Pünktlich zur Öffnung um 10 Uhr da sein."),
  ("2", "Palazzo Massimo", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Unter 18 meist frei."),
  ("28", "Kuppel", "🎫", "Optional: Ticket für die Kuppel VOR ORT an der Kasse."),
  ("31", "San Crisogono", "💶", "Unterkirche ca. 3 € BAR vor Ort."),
