@@ -7,6 +7,19 @@ SITE = "https://itdevelopmenthgn.github.io/ausflug/"
 DATES = {"27": "2026-12-27", "28": "2026-12-28", "29": "2026-12-29", "30": "2026-12-30", "31": "2026-12-31",
          "1": "2027-01-01", "2": "2027-01-02", "3": "2027-01-03", "4": "2027-01-04", "5": "2027-01-05"}
 LABEL_TIME = {"Vormittag": "10:00", "Mittag": "12:30", "Nachmittag": "14:30", "Abend": "19:00"}
+# Ticket-Status: (Tag, Stichwort im Titel) -> (Zeichen, Text)
+TICKETS = [
+ ("30", "San Clemente", "✅", "GEBUCHT: San Clemente Ausgrabungen, 9:00 Uhr – Ticket auf dem Handy bereithalten."),
+ ("30", "Kolosseum", "✅", "GEBUCHT: Kolosseum mit Arena, 10:30 Uhr – Ticket auf dem Handy bereithalten."),
+ ("30", "Palatin", "✅", "Im Kolosseum-Ticket enthalten (Forum Romanum und Palatin), bitte auf dem Ticket prüfen."),
+ ("29", "Ostia Antica", "🎫", "Ticket VOR ORT kaufen: ca. 18 € für Erwachsene, unter 18 meist frei, bar oder mit Karte."),
+ ("2", "Kapuzinergruft", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Pünktlich zur Öffnung um 10 Uhr da sein."),
+ ("2", "Palazzo Massimo", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Unter 18 meist frei."),
+ ("28", "Kuppel", "🎫", "Optional: Ticket für die Kuppel VOR ORT an der Kasse."),
+ ("31", "San Crisogono", "💶", "Unterkirche ca. 3 € BAR vor Ort."),
+ ("3", "Bocca della Verità", "💶", "Kleine SPENDE (Bargeld)."),
+ ("27", "Piazza Navona", "🎫", "Heute Bus-/Metrotickets kaufen: 7-Tage-Karten (CIS) für Papa, Mama, Samuel, Elana und Benjamin, am Automaten oder im Tabacchi. Oder kontaktlos mit der Bankkarte zahlen."),
+]
 SPECIAL_DUR = {"7:15": 135, "18:35": 135, "0:00": 30}     # Flüge ca. 2:15 h, Mitternacht kurz
 ALARM = {("27", "5:15"): 120, ("27", "7:15"): 180, ("30", "9:00"): 60, ("30", "10:30"): 60}   # Minuten vorher
 
@@ -31,6 +44,7 @@ def fold(line):
 def uid(*p): return hashlib.md5("|".join(p).encode()).hexdigest() + "@roma-con-bambini"
 
 events = []
+day_tickets = {}
 stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
 for key, date in DATES.items():
@@ -62,7 +76,8 @@ for key, date in DATES.items():
         elif n + 1 < len(timed) and timed[n + 1][0] > start: stop = timed[n + 1][0]
         else: stop = start + datetime.timedelta(minutes=60)
         names = []
-        for st in re.findall(r"<strong>(.*?)</strong>", raw, re.S):
+        linked = re.findall(r'<a class="pl"[^>]*><strong>(.*?)</strong></a>', raw, re.S)
+        for st in (linked or re.findall(r"<strong>(.*?)</strong>", raw, re.S)):
             t2 = text(st)
             if t2 and t2 not in names and len(t2) < 45: names.append(t2)
         lead = re.match(r"^([^\w<]{1,3})", text(raw))
@@ -80,8 +95,16 @@ for key, date in DATES.items():
         ev = dict(uid=uid(key, hm, body[:40]), start=start, end=stop, summary=summary,
                   desc=f"{body}\n\nTag: {title}\nZeitplan: {SITE}zeitplan.html#tag-{key}", loc="Rom, Italien")
         if (key, hm) in ALARM: ev["alarm"] = ALARM[(key, hm)]
+        for tk, word, mark, ttext in TICKETS:
+            if tk == key and word in summary and "ticket" not in ev:
+                ev["summary"] = f"{mark} {ev['summary']}"; ev["desc"] = f"🎟 TICKET: {ttext}\n\n{ev['desc']}"; ev["ticket"] = f"{mark} {ttext}"
+                day_tickets.setdefault(key, []).append(f"{mark} {ttext}")
         events.append(ev)
 
+for e in events:
+    if "allday" in e:
+        k = next(k for k, v in DATES.items() if v == e["allday"].isoformat())
+        if k in day_tickets: e["desc"] = "🎟 TICKETS HEUTE:\n" + "\n".join(day_tickets[k]) + "\n\n" + e["desc"]; e["summary"] = e["summary"] + " 🎟"
 # Rückflug als eigener Termin (steht im Zeitplan im Satz „Am Flughafen …“)
 events.append(dict(uid=uid("rueckflug"), start=datetime.datetime(2027, 1, 5, 18, 35), end=datetime.datetime(2027, 1, 5, 20, 50),
                    summary="✈️ Rückflug nach Hause (Abflug 18:35)", desc="Ca. 16:30 Uhr am Flughafen sein. Buggy bis zum Gate.", loc="Flughafen Rom", alarm=180))
