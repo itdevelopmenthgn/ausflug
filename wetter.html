@@ -37,6 +37,18 @@
       <p class="infobox">Richtwerte aus dem langjährigen Klimamittel, keine Vorhersage. Kurz vor Abreise die echte Vorhersage prüfen.</p>
     </div>
 
+    <section id="live">
+      <h2>🌦️ Aktuelles Wetter in Rom</h2>
+      <div class="card tiber" id="wx-now"><p class="hint">Wetter wird geladen …</p></div>
+      <h3 style="margin-top:18px">Die nächsten 16 Tage</h3>
+      <div class="wx-strip" id="wx-strip"></div>
+      <h3 style="margin-top:18px">Unsere Reisetage</h3>
+      <div class="card" id="wx-trip" style="overflow-x:auto"></div>
+      <h3 style="margin-top:18px">📊 So war das Wetter an unseren Reisetagen in den letzten 10 Jahren</h3>
+      <div id="wx-hist"></div>
+      <p class="hint">Vorhersagen gibt es ca. 16 Tage im Voraus. Bis dahin stehen bei den Reisetagen die Klima-Richtwerte. Wetterdaten: <a href="https://open-meteo.com/" rel="noopener">Open-Meteo.com</a> (CC BY 4.0). Die Vorhersage wird bei jedem Öffnen der Seite aktualisiert. Die Werte der letzten 10 Jahre (2016/17 bis 2025/26) sind Messwerte aus dem Open-Meteo-Archiv (ERA5). Regentag heißt mindestens 1 mm Niederschlag.</p>
+    </section>
+
     <section>
       <div class="climate">
         <div class="card sun"><span class="ico">☀️</span><div><strong>12–14 °C</strong>tagsüber, in der Sonne angenehm</div></div>
@@ -118,5 +130,7 @@
     Familienreise Rom · 27.12.–05.01. · Alle Zeiten, Preise und Öffnungszeiten sind Richtwerte – kurz vorher prüfen.
   </footer>
   <script src="site.js"></script>
+  <script src="wetter-historie.js"></script>
+  <script src="wetter.js"></script>
 </body>
 </html>
