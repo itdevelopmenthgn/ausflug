@@ -380,6 +380,16 @@ section:target, li:target, h3:target, .card:target { background: var(--sun-soft)
 .wx-now > div { display: flex; flex-direction: column; gap: 2px; }
 .wx-big { font-size: 3.2rem; line-height: 1; }
 .wx-temp { font-family: var(--f-head); font-size: 2rem; }
+.wx-home { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
+.wx-home > div { display: flex; flex-direction: column; gap: 2px; flex: 1 1 200px; }
+.wx-mid { font-size: 1.8rem; line-height: 1; }
+.wx-diff { background: var(--terra); color: #fff; border-radius: 14px; padding: 8px 14px; text-align: center; line-height: 1.25; font-size: .9rem; }
+.wx-diff b { font-size: 1.25rem; }
+.wx-diff.cold { background: var(--tiber, #2f7fb5); }
+.wx-home-day { font-size: .8rem; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 3px; margin-top: 2px; }
+.wx-home-day b { color: var(--terra); }
+.wx-dcell b { color: var(--terra); font-size: 1.1rem; }
+.wx-dcell.cold b { color: var(--tiber, #2f7fb5); }
 .wx-strip { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 10px; scrollbar-width: thin; }
 .wx-day { flex: none; width: 92px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 8px; text-align: center; display: flex; flex-direction: column; gap: 2px; font-size: .88rem; }
 .wx-day.trip { border: 2px solid var(--terra); background: var(--terra-soft); }
