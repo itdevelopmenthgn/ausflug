@@ -31,6 +31,17 @@
     return ["🌡️", "–"];
   }
   function r(x) { return Math.round(x); }
+  /* Ab dem 8. Tag sind Einzelheiten unsicher: dann zeigen wir einen Trend nach Regenwahrscheinlichkeit
+     statt des schlimmsten Wettersymbols des Tages (sonst steht schnell „Gewitter“ bei 40 % Regenrisiko). */
+  var TREND_AB = 8, TODAY = null;
+  function ahead(iso) { if (!TODAY) return 0; return Math.round((new Date(iso + "T12:00:00") - new Date(TODAY + "T12:00:00")) / 864e5); }
+  function isTrend(iso) { return ahead(iso) >= TREND_AB; }
+  function look(iso, x) {
+    if (!isTrend(iso)) return wmo(x.code);
+    if (x.rain >= 55) return ["🌧️", "Regen wahrscheinlich"];
+    if (x.rain >= 25) return ["🌦️", "Regen möglich"];
+    return x.code <= 2 ? wmo(x.code) : ["⛅", "wechselhaft, eher trocken"];
+  }
   var HIST = window.WETTER_HISTORIE || {};
   function hist(iso) { return HIST[iso.slice(5)]; }
   var HHIST = window.WETTER_HEIMAT || {};
@@ -68,6 +79,7 @@
 
   load(function (d, hd) {
     var days = byDate(d), hdays = byDate(hd);
+    TODAY = d && d.daily ? d.daily.time[0] : null;
     var last = d && d.daily ? d.daily.time[d.daily.time.length - 1] : null;
     var firstTrip = TRIP[0][1];
 
@@ -102,10 +114,10 @@
     var strip = el("wx-strip");
     if (strip && d && d.daily) {
       strip.innerHTML = d.daily.time.map(function (t) {
-        var x = days[t], w3 = wmo(x.code), trip = t >= firstTrip ? " trip" : "";
+        var x = days[t], w3 = look(t, x), trip = (t >= firstTrip ? " trip" : "") + (isTrend(t) ? " trend" : "");
         var hx = hdays[t];
         return '<div class="wx-day' + trip + '"><b>' + fmtDay(t) + '</b><span class="wx-ico">' + w3[0] + '</span><span>' + r(x.max) + '° / ' + r(x.min) +
-          '°</span><span class="hint">💧 ' + x.rain + ' %</span>' +
+          '°</span><span class="hint">💧 ' + x.rain + ' %</span>' + (isTrend(t) ? '<span class="wx-trend">Trend</span>' : '') +
           (hx ? '<span class="wx-home-day" title="' + HOME + ': ' + r(hx.max) + '° / ' + r(hx.min) + '°">🏠 ' + r(hx.max) + '° · <b>' + dtxt(dnum(x.max, hx.max)) + '</b></span>' : '') + '</div>';
       }).join("");
     }
@@ -121,12 +133,14 @@
         if (x && hx) { home = r(hx.max) + '° / ' + r(hx.min) + '°<br><span class="hint">Vorhersage</span>'; diff = dnum(x.max, hx.max); }
         else if (h && hh) { home = r(hh.avgmax) + '° / ' + r(hh.avgmin) + '°<br><span class="hint">Ø 10 Jahre</span>'; diff = dnum(h.avgmax, hh.avgmax); }
         var hcell = home ? '<td>' + home + '</td><td class="wx-dcell' + (diff < 0 ? ' cold' : '') + '"><b>' + dtxt(diff) + '</b></td>' : '<td>–</td><td>–</td>';
-        if (x) { var w4 = wmo(x.code); return '<tr><td><strong>' + t[2] + '</strong></td><td>' + w4[0] + ' ' + w4[1] + '<br><span class="hint">' + r(x.max) + '° / ' + r(x.min) + '° · 💧 ' + x.rain + ' %</span></td>' + hcell + hc + '</tr>'; }
+        if (x) { var w4 = look(t[1], x), tr = isTrend(t[1]);
+          return '<tr' + (tr ? ' class="wx-trendrow"' : '') + '><td><strong>' + t[2] + '</strong></td><td>' + w4[0] + ' ' + w4[1] + (tr ? ' <span class="wx-trend">Trend</span>' : '') +
+            '<br><span class="hint">' + r(x.max) + '° / ' + r(x.min) + '° · 💧 ' + x.rain + ' %</span></td>' + hcell + hc + '</tr>'; }
         var from = new Date(t[1] + "T12:00:00"); from.setDate(from.getDate() - 15);
         return '<tr class="wx-pending"><td><strong>' + t[2] + '</strong></td><td>noch keine Vorhersage<br><span class="hint">ab ca. ' + from.getDate() + '.' + (from.getMonth() + 1) + '.</span></td>' + hcell + hc + '</tr>';
       }).join("");
       trip.innerHTML = '<table class="mtable"><thead><tr><th>Tag</th><th>Rom</th><th>🏠 ' + HOME + '</th><th>Rom wärmer um</th><th>Rom, letzte 10 Jahre</th></tr></thead><tbody>' + rows + '</tbody></table>' +
-        '<p class="hint">Der Unterschied vergleicht die Tageshöchstwerte. Solange es noch keine Vorhersage gibt, werden die Mittelwerte der letzten 10 Jahre beider Orte verglichen.</p>';
+        '<p class="hint"><span class="wx-trend">Trend</span> = mehr als 7 Tage entfernt. So weit voraus sind sich die Wettermodelle oft uneinig, deshalb zeigen wir dort nur die Tendenz nach Regenwahrscheinlichkeit. Ab ca. 7 Tagen vorher kommt das genaue Wettersymbol. Der Unterschied vergleicht die Tageshöchstwerte. Solange es noch keine Vorhersage gibt, werden die Mittelwerte der letzten 10 Jahre beider Orte verglichen.</p>';
     }
 
     // Wetter-Seite: Historie je Tag aufklappbar
@@ -153,8 +167,8 @@
       var chips = det.querySelector(".day-title .chips"); if (!chips) return;
       var li = document.createElement("li");
       if (x) {
-        var w5 = wmo(x.code);
-        li.className = "chip tiber wx-chip"; li.title = "Vorhersage: " + w5[1] + ", Regenwahrscheinlichkeit " + x.rain + " %";
+        var w5 = look(t[1], x), tr5 = isTrend(t[1]);
+        li.className = "chip tiber wx-chip" + (tr5 ? " trend" : ""); li.title = (tr5 ? "Trend (noch unsicher): " : "Vorhersage: ") + w5[1] + ", Regenwahrscheinlichkeit " + x.rain + " %";
         li.textContent = w5[0] + " " + r(x.max) + "° / " + r(x.min) + "° · 💧" + x.rain + " %" + (hx ? " · 🏠 " + dtxt(dnum(x.max, hx.max)) : "");
         if (hx) li.title += ". " + HOME + ": " + r(hx.max) + "° / " + r(hx.min) + "°, Rom ist " + dword(dnum(x.max, hx.max));
       } else {

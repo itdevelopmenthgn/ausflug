@@ -393,6 +393,10 @@ section:target, li:target, h3:target, .card:target { background: var(--sun-soft)
 .wx-strip { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 10px; scrollbar-width: thin; }
 .wx-day { flex: none; width: 92px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 8px; text-align: center; display: flex; flex-direction: column; gap: 2px; font-size: .88rem; }
 .wx-day.trip { border: 2px solid var(--terra); background: var(--terra-soft); }
+.wx-day.trend { border-style: dashed; opacity: .85; }
+.wx-trend { display: inline-block; font-size: .7rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--muted); border-radius: 999px; padding: 0 6px; margin: 2px auto 0; }
+.wx-trendrow td:nth-child(2) { color: var(--muted); }
+.chip.wx-chip.trend { border-style: dashed; opacity: .85; }
 .wx-ico { font-size: 1.6rem; }
 .wx-pending td { color: var(--muted); }
 .wx-hd { margin-top: 8px; padding: 10px 14px; }
