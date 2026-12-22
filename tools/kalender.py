@@ -18,13 +18,13 @@ TICKETS = [
  ("28", "Kuppel", "🎫", "Optional: Ticket für die Kuppel VOR ORT an der Kasse."),
  ("31", "San Crisogono", "💶", "Unterkirche ca. 3 € BAR vor Ort."),
  ("3", "Bocca della Verità", "💶", "Kleine SPENDE (Bargeld)."),
- ("27", "Piazza Navona", "🎫", "Bustickets: Am Flughafen für Samuel, Elana und Benjamin je 3 BIT (1,50 €) kaufen (Bus 892 zur Unterkunft, Bus 98 hin und zurück), Papa und Mama zahlen mit Tap&Go (kontaktlos, max. 8,50 €/Tag). Amelia und Liora fahren gratis."),
+ ("27", "Piazza Navona", "🎫", "Bustickets: Am Flughafen für Samuel, Elana und Benjamin je 2 BIT (1,50 €) kaufen (Bus 98 hin und zurück), Papa und Mama zahlen mit Tap&Go (kontaktlos, max. 8,50 €/Tag). Amelia und Liora fahren gratis."),
  ("27", "SIT-Shuttle", "🎫", "SIT-Shuttle: Ticket online gebucht? (13 € Hin+Rück p. P., Liora gratis) – Ticket auf dem Handy. Ab Fiumicino T3, Stallo 16, 15 Min. vorher da sein."),
  ("5", "SIT-Shuttle", "🎫", "SIT-Shuttle-Ticket (Rückfahrt) auf dem Handy bereithalten. Ab Circonvallazione Aurelia 19, 15 Min. vorher da sein."),
  ("29", "Metro Irnerio", "🎫", "An der Metro Irnerio für Papa, Mama, Samuel, Elana und Benjamin je eine CIS (7 Tage, 29 €) auf die aufladbare Karte laden. Gilt 29.12.–4.1."),
 ]
 SPECIAL_DUR = {"7:15": 135, "18:35": 135, "0:00": 30}     # Flüge ca. 2:15 h, Mitternacht kurz
-ALARM = {("27", "5:15"): 120, ("27", "10:40"): 30, ("5", "14:00"): 30, ("5", "14:40"): 30, ("27", "7:15"): 180, ("30", "9:00"): 60, ("30", "10:30"): 60}   # Minuten vorher
+ALARM = {("27", "5:15"): 120, ("27", "10:40"): 30, ("5", "13:50"): 30, ("5", "14:40"): 30, ("27", "7:15"): 180, ("30", "9:00"): 60, ("30", "10:30"): 60}   # Minuten vorher
 
 s = open(os.path.join(BASE, "zeitplan.html"), encoding="utf-8").read()
 
@@ -89,7 +89,7 @@ for key, date in DATES.items():
             first = re.split(r"(?<!ca)(?<!Min)(?<!Std)(?<!ggf)(?<!z\.B)(?<=[.!?:])\s", body, maxsplit=1)[0].rstrip(".:")
             summary = first if len(first) <= 60 else first[:57] + "…"
         FIX = {("27", "9:30"): "✈️ Landung in Rom", ("27", "10:40"): "🚐 SIT-Shuttle Flughafen → Circonvallazione Aurelia",
-               ("27", "11:25"): "🚌 Bus 892 / Taxi zur Unterkunft", ("5", "14:00"): "🚌 Mit Gepäck zur SIT-Haltestelle",
+               ("27", "11:25"): "🚶 Zu Fuß zur Unterkunft (1,5 km)", ("5", "13:50"): "🚶 Zu Fuß zur SIT-Haltestelle (1,5 km)",
                ("5", "14:40"): "🚐 SIT-Shuttle zum Flughafen", ("5", "15:20"): "✈️ Am Flughafen: Koffer aufgeben", ("27", "5:15"): "✈️ Am Abflughafen sein"}
         if (key, hm) in FIX: summary = FIX[(key, hm)]
         if lab == "optional": summary = "Optional: " + summary
