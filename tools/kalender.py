@@ -18,10 +18,10 @@ TICKETS = [
  ("28", "Kuppel", "🎫", "Optional: Ticket für die Kuppel VOR ORT an der Kasse."),
  ("31", "San Crisogono", "💶", "Unterkirche ca. 3 € BAR vor Ort."),
  ("3", "Bocca della Verità", "💶", "Kleine SPENDE (Bargeld)."),
- ("27", "Piazza Navona", "🎫", "Bustickets: Am Flughafen für Samuel, Elana und Benjamin je 2 BIT (1,50 €) kaufen (Bus 98 hin und zurück), Papa und Mama zahlen mit Tap&Go (kontaktlos, max. 8,50 €/Tag). Amelia und Liora fahren gratis."),
+ ("27", "Piazza Navona", "🎫", "Bustickets: Am Flughafen für Samuel, Elana und Benjamin je 2 BIT (1,50 €) kaufen (Bus 98 hin und zurück), Papa, Mama und Mathi zahlen mit Tap&Go (kontaktlos, max. 8,50 €/Tag). Amelia und Liora fahren gratis."),
  ("27", "SIT-Shuttle", "🎫", "SIT-Shuttle: Ticket online gebucht? (13 € Hin+Rück p. P., Liora gratis) – Ticket auf dem Handy. Ab Fiumicino T3, Stallo 16, 15 Min. vorher da sein."),
  ("5", "SIT-Shuttle", "🎫", "SIT-Shuttle-Ticket (Rückfahrt) auf dem Handy bereithalten. Ab Circonvallazione Aurelia 19, 15 Min. vorher da sein."),
- ("29", "Metro Irnerio", "🎫", "An der Metro Irnerio für Papa, Mama, Samuel, Elana und Benjamin je eine CIS (7 Tage, 29 €) auf die aufladbare Karte laden. Gilt 29.12.–4.1."),
+ ("29", "Metro Irnerio", "🎫", "An der Metro Irnerio für Papa, Mama, Mathi, Samuel, Elana und Benjamin je eine CIS (7 Tage, 29 €) auf die aufladbare Karte laden. Gilt 29.12.–4.1."),
 ]
 SPECIAL_DUR = {"7:15": 135, "18:35": 135, "0:00": 30}     # Flüge ca. 2:15 h, Mitternacht kurz
 ALARM = {("27", "5:15"): 120, ("27", "10:40"): 30, ("5", "13:50"): 30, ("5", "14:40"): 30, ("27", "7:15"): 180, ("30", "9:00"): 60, ("30", "10:30"): 60}   # Minuten vorher

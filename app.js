@@ -31,6 +31,7 @@
   var people = [
     { id: "e1",  name: "Papa", age: null, role: "adult", emoji: "👨" },
     { id: "e2",  name: "Mama", age: null, role: "adult", emoji: "👩" },
+    { id: "e3", name: "Mathi", age: 39, role: "adult", emoji: "🧑" },
     { id: "k16", name: "Samuel",  age: 16, role: "teen",  emoji: "🧑" },
     { id: "k13", name: "Elana",  age: 13, role: "teen",  emoji: "👧" },
     { id: "k10", name: "Benjamin",  age: 10, role: "kid",   emoji: "👦" },
