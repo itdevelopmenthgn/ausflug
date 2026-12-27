@@ -4,7 +4,7 @@
   if (typeof L === "undefined" || !window.ROUTEN) return;
 
   var COL = { "27": "#e4572e", "28": "#8e44ad", "29": "#c0392b", "30": "#16a085", "31": "#2f7da8",
-              "1": "#d4a017", "2": "#d35400", "3": "#27ae60", "4": "#34495e", "5": "#e84393" };
+              "1": "#d4a017", "2": "#d35400", "3": "#27ae60", "4": "#34495e", "5": "#e84393", "27m": "#d35400" };
   var EVENING = "#1f2a44";
 
   function pin(html, color, cls) {
@@ -47,9 +47,9 @@
   }
 
   document.querySelectorAll("details.day").forEach(function (d) {
-    var box = d.querySelector(".daymap");
-    if (!box) return;
-    if (d.open) build(box);
-    d.addEventListener("toggle", function () { if (d.open) setTimeout(function () { build(box); }, 30); });
+    var boxes = d.querySelectorAll(".daymap");
+    function all() { boxes.forEach(build); }
+    if (d.open) all();
+    d.addEventListener("toggle", function () { if (d.open) setTimeout(all, 30); });
   });
 })();

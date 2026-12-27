@@ -55,7 +55,8 @@
   function openHash() {
     if (!location.hash) return;
     var el = document.getElementById(location.hash.slice(1));
-    if (el && el.tagName === "DETAILS") el.open = true;
+    var box = el && el.closest("details");
+    if (box) { box.open = true; setTimeout(function () { el.scrollIntoView(); }, 60); }
   }
   openHash();
   window.addEventListener("hashchange", openHash);
