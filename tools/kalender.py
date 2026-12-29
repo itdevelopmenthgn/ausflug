@@ -10,8 +10,8 @@ LABEL_TIME = {"Vormittag": "10:00", "Mittag": "12:30", "Nachmittag": "14:30", "A
 # Ticket-Status: (Tag, Stichwort im Titel) -> (Zeichen, Text)
 TICKETS = [
  ("30", "San Clemente", "✅", "GEBUCHT: San Clemente Ausgrabungen, 9:00 Uhr – Ticket auf dem Handy bereithalten."),
- ("30", "Kolosseum", "✅", "GEBUCHT: Kolosseum mit Arena, 10:30 Uhr – Ticket auf dem Handy bereithalten."),
- ("30", "Palatin", "✅", "Im Kolosseum-Ticket enthalten (Forum Romanum und Palatin), bitte auf dem Ticket prüfen."),
+ ("30", "Kolosseum", "✅", "GEBUCHT: Kolosseum mit Forum und Palatin, 11:15 Uhr (ohne Arena), spätestens 10:55 an der Kontrolle – Ticket auf dem Handy bereithalten."),
+ ("30", "Palatin", "✅", "Im Kolosseum-Ticket enthalten (Forum Romanum und Palatin). Nur ein Einlass, letzter Einlass 15:30."),
  ("29", "Ostia Antica", "🎫", "Ticket VOR ORT kaufen: ca. 18 € für Erwachsene, unter 18 meist frei, bar oder mit Karte."),
  ("2", "Santa Maria Immacolata", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Pünktlich zur Öffnung um 10 Uhr da sein."),
  ("2", "Palazzo Massimo", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Unter 18 meist frei."),
@@ -24,7 +24,7 @@ TICKETS = [
  ("28", "Metro Lepanto", "🎫", "An der Metro Lepanto für Papa, Mama, Mathi, Samuel, Elana und Benjamin je eine CIS (7 Tage, 29 €) auf die aufladbare Karte laden, erst am 29.12. benutzen. Gilt 29.12.–4.1."),
 ]
 SPECIAL_DUR = {"7:15": 135, "18:35": 135, "0:00": 30}     # Flüge ca. 2:15 h, Mitternacht kurz
-ALARM = {("27", "5:15"): 120, ("27", "10:40"): 30, ("5", "13:50"): 30, ("5", "14:40"): 30, ("27", "7:15"): 180, ("30", "9:00"): 60, ("30", "10:30"): 60}   # Minuten vorher
+ALARM = {("27", "5:15"): 120, ("27", "10:40"): 30, ("5", "13:50"): 30, ("5", "14:40"): 30, ("27", "7:15"): 180, ("30", "9:00"): 60, ("30", "11:15"): 60}   # Minuten vorher
 
 s = open(os.path.join(BASE, "zeitplan.html"), encoding="utf-8").read()
 
