@@ -16,7 +16,6 @@ TICKETS = [
  ("2", "Santa Maria Immacolata", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Pünktlich zur Öffnung um 10 Uhr da sein."),
  ("2", "Palazzo Massimo", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Unter 18 meist frei."),
  ("28", "Kuppel", "🎫", "Optional: Ticket für die Kuppel VOR ORT an der Kasse."),
- ("31", "San Crisogono", "💶", "Unterkirche ca. 3 € BAR vor Ort."),
  ("3", "Bocca della Verità", "💶", "Kleine SPENDE (Bargeld)."),
  ("27", "Piazza Navona", "🎫", "Bustickets: Am Flughafen für Samuel, Elana und Benjamin je 2 BIT (1,50 €) kaufen (Bus 98 hin und zurück), Papa, Mama und Mathi zahlen mit Tap&Go (kontaktlos, max. 8,50 €/Tag). Amelia und Liora fahren gratis."),
  ("27", "SIT-Shuttle", "🎫", "SIT-Shuttle: Ticket online gebucht? (13 € Hin+Rück p. P., Liora gratis) – Ticket auf dem Handy. Ab Fiumicino T3, Stallo 16, 15 Min. vorher da sein."),
