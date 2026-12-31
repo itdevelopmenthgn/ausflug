@@ -24,7 +24,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:46c6f8751f6b011d383f9a8d78ad6534@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -88,7 +88,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:ee1e39c00795e52c7f2a01786d1983e1@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T051500
 DTEND;TZID=Europe/Rome:20261227T071500
 SUMMARY:✈️ Am Abflughafen sein
@@ -105,7 +105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8e72570568d5bd43ab424e488f07c3a@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T071500
 DTEND;TZID=Europe/Rome:20261227T093000
 SUMMARY:✈️ Hinflug nach Rom (Abflug 7:15)
@@ -122,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc01914c3a550902568877498048292d@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T093000
 DTEND;TZID=Europe/Rome:20261227T104000
 SUMMARY:✈️ Landung in Rom
@@ -136,7 +136,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:678335694e89d10587dcd239474caa65@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T104000
 DTEND;TZID=Europe/Rome:20261227T112500
 SUMMARY:🎫 🚐 SIT-Shuttle Flughafen → Circonvallazione Aurelia
@@ -156,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9f84d447a87045a08e2756186ee3e90d@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T112500
 DTEND;TZID=Europe/Rome:20261227T120000
 SUMMARY:🚶 Zu Fuß zur Unterkunft (1\,5 km)
@@ -169,7 +169,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:a8ff95c443b4b874466ee082818751d8@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T120000
 DTEND;TZID=Europe/Rome:20261227T124500
 SUMMARY:Koffer abstellen
@@ -180,7 +180,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:83a71d0859323ab92b290c489474f6c9@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T124500
 DTEND;TZID=Europe/Rome:20261227T143000
 SUMMARY:Großeinkauf
@@ -193,7 +193,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:c9f70c1f29da7e452ddd8603be93ec27@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T143000
 DTEND;TZID=Europe/Rome:20261227T160000
 SUMMARY:Einchecken und Mittagsschlaf für alle
@@ -204,7 +204,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:8753fc1c9d730b90fc72eea32056d12a@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T160000
 DTEND;TZID=Europe/Rome:20261227T164500
 SUMMARY:🎫 Piazza Navona
@@ -219,7 +219,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:8a2dbd3d581c27ca120dc9daf959c8ff@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T164500
 DTEND;TZID=Europe/Rome:20261227T173000
 SUMMARY:🎨 Sant’Agostino → San Luigi dei Francesi
@@ -233,7 +233,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:de7f1bf0fc6ed9a430688ea3583bea4c@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T173000
 DTEND;TZID=Europe/Rome:20261227T181500
 SUMMARY:⛪ Sant’Ignazio
@@ -247,7 +247,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:46b2fe75b1d0bd005e6e0af8850ec815@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261227T181500
 DTEND;TZID=Europe/Rome:20261227T191500
 SUMMARY:Largo Argentina
@@ -260,7 +260,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:e63ed0b152a7c1e639057c8c264096ec@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 TRANSP:TRANSPARENT
@@ -302,7 +302,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:6bbb6148610562867fe694e1ad793cc5@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T080000
 DTEND;TZID=Europe/Rome:20261228T083000
 SUMMARY:Abfahrt an der Unterkunft
@@ -313,7 +313,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:02758b8d40851b0508305d5361ad3596@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T083000
 DTEND;TZID=Europe/Rome:20261228T094500
 SUMMARY:Petersdom
@@ -325,7 +325,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:ccff2c743686b79a0170a30cedca655d@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T094500
 DTEND;TZID=Europe/Rome:20261228T103000
 SUMMARY:Campo Santo Teutonico
@@ -337,7 +337,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:682089328b6a0b90e30c72faac469a76@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T103000
 DTEND;TZID=Europe/Rome:20261228T111500
 SUMMARY:0-€-Scheine
@@ -348,7 +348,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:0892f3235739b8d552516875547834d1@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T111500
 DTEND;TZID=Europe/Rome:20261228T113000
 SUMMARY:🎫 Optional: Kuppel
@@ -360,7 +360,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:f0c01052ed03ca3b7a47863176a42524@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T113000
 DTEND;TZID=Europe/Rome:20261228T121500
 SUMMARY:🥐 Il Gianfornaio
@@ -373,7 +373,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:9ad240c07d35e8d3ce9a9123d663097a@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T121500
 DTEND;TZID=Europe/Rome:20261228T130000
 SUMMARY:🎫 Metro Lepanto
@@ -389,7 +389,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:9d53fbc67a0f2573ecda894a5f6e0993@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T130000
 DTEND;TZID=Europe/Rome:20261228T143000
 SUMMARY:Spielplatz-Pause im Parco Adriano
@@ -402,7 +402,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:694cb0a2184454aac95a18e82c05ea4a@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261228T143000
 DTEND;TZID=Europe/Rome:20261228T153000
 SUMMARY:Engelsburg → Engelsbrücke
@@ -414,7 +414,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:89d20a304899e4dcddccd1e31452636c@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
@@ -449,7 +449,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:86355f35725e644a9967f6f1b85a1af2@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261229T082000
 DTEND;TZID=Europe/Rome:20261229T094000
 SUMMARY:Abfahrt an der Unterkunft
@@ -461,7 +461,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:bb9c113667e79d99d762f93525557f1e@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261229T094000
 DTEND;TZID=Europe/Rome:20261229T102000
 SUMMARY:🛒 Todis
@@ -473,7 +473,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:07d9985d05d00b7dcf19c0ecb3013364@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261229T102000
 DTEND;TZID=Europe/Rome:20261229T123000
 SUMMARY:🎫 Ostia Antica → Synagoge
@@ -486,7 +486,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:f45cbc6fbac422395b711dd1e0d5469e@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261229T123000
 DTEND;TZID=Europe/Rome:20261229T143000
 SUMMARY:Picknick in den Ruinen
@@ -496,7 +496,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:0f213187ce5c3f77e93f5ac85b53cb24@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261229T143000
 DTEND;TZID=Europe/Rome:20261229T153000
 SUMMARY:Cestius-Pyramide
@@ -507,7 +507,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:e27452aa59867d86d846bd18fca0a797@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
@@ -558,7 +558,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:df69586aeaa969d77577f761f57e4076@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T080000
 DTEND;TZID=Europe/Rome:20261230T090000
 SUMMARY:Abfahrt an der Unterkunft\, Bus 889 um 8:04\, dann Metro A …
@@ -569,7 +569,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:c851376c53a21e3cb57f40bdf16c0daa@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T090000
 DTEND;TZID=Europe/Rome:20261230T095500
 SUMMARY:✅ ⛪ San Clemente
@@ -589,7 +589,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dd349eba36a036bf167a22f2fb8d0a4c@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T095500
 DTEND;TZID=Europe/Rome:20261230T104000
 SUMMARY:🛝 Spielplatz-Pause im Colle-Oppio-Park
@@ -602,7 +602,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:e5fcca3df4b1c48902981fade2ad2066@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T104000
 DTEND;TZID=Europe/Rome:20261230T111500
 SUMMARY:✅ Zu Fuß zum Kolosseum\, gegen 10:55 an der Sicherheitskontr…
@@ -615,7 +615,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:9a6b383f02242db9a6a104cabc7ca579@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T111500
 DTEND;TZID=Europe/Rome:20261230T123000
 SUMMARY:✅ Kolosseum
@@ -634,7 +634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c025205d66cc330373f1d771957188b6@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T123000
 DTEND;TZID=Europe/Rome:20261230T130000
 SUMMARY:Picknick oder Snack\, im Gelände gibt es wenig zu kaufen
@@ -645,7 +645,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:ca5298aba6530dcaab179822dd22ead4@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T130000
 DTEND;TZID=Europe/Rome:20261230T160000
 SUMMARY:✅ Palatin → Forum Romanum
@@ -658,7 +658,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:023e5e07ae4968890ebcb07c36d135f5@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T160000
 DTEND;TZID=Europe/Rome:20261230T165200
 SUMMARY:Kapitol-Terrasse
@@ -669,7 +669,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:21c3d2d7662d29316ddaaf2d3998e8f0@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T165200
 DTEND;TZID=Europe/Rome:20261230T172500
 SUMMARY:Bus H ab Ara Coeli/Piazza Venezia
@@ -680,7 +680,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:58d2d65eb8ceb4f433375d82757fa60b@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T172500
 DTEND;TZID=Europe/Rome:20261230T181000
 SUMMARY:🍦 Gelateria Rosamundi
@@ -691,7 +691,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:227970833b7819b82a5e87a3b0862d7f@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261230T181000
 DTEND;TZID=Europe/Rome:20261230T191000
 SUMMARY:Vorrat für Silvester und Neujahr
@@ -704,7 +704,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:e43dcbf4b182e6065d0c5d12cd891f97@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
@@ -745,7 +745,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:64fb5a617ad0a34291c9977d47a92c35@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T102700
 DTEND;TZID=Europe/Rome:20261231T110200
 SUMMARY:Bus 98 → Paola
@@ -756,7 +756,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:5fd67c8215ef7645d714dabaede272cf@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T110200
 DTEND;TZID=Europe/Rome:20261231T111500
 SUMMARY:Bus 870 → P.le Garibaldi
@@ -768,7 +768,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:0bf3d0da36a10fdc9755b7061685660a@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T111500
 DTEND;TZID=Europe/Rome:20261231T114500
 SUMMARY:Gianicolo-Terrasse
@@ -779,7 +779,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:d7bc4d5689ec6763fb5aac1fb1b94757@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T114500
 DTEND;TZID=Europe/Rome:20261231T121500
 SUMMARY:💥 12:00 Uhr feuert die Kanone
@@ -791,7 +791,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:461fa252fe3235bf26540868d67dfe3b@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T121500
 DTEND;TZID=Europe/Rome:20261231T124500
 SUMMARY:⛲ Fontanone
@@ -804,7 +804,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:60ef1a37746b4e54e1f8dba45e42c864@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T124500
 DTEND;TZID=Europe/Rome:20261231T140000
 SUMMARY:🍕 Mittagessen in Trastevere
@@ -816,7 +816,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:acf6af6620c6be63f6a72ba0cd03e164@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T140000
 DTEND;TZID=Europe/Rome:20261231T144500
 SUMMARY:Santa Maria in Trastevere
@@ -827,7 +827,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:4a9d938b576e463fc8d0bfa38aaf4b28@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T144500
 DTEND;TZID=Europe/Rome:20261231T153000
 SUMMARY:Tiberinsel → Jüdisches Viertel
@@ -838,7 +838,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:febd67f14795a1cfaa23b9278221bbf7@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T153000
 DTEND;TZID=Europe/Rome:20261231T154500
 SUMMARY:🐈 Largo Argentina
@@ -849,7 +849,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:bbb70d97dff7a0766cfb713e8a297873@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T154500
 DTEND;TZID=Europe/Rome:20261231T190000
 SUMMARY:Zurück nach Hause:
@@ -861,7 +861,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:9d9cd38dd9891237f2ad8f8c6f1a2b21@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261231T190000
 DTEND;TZID=Europe/Rome:20270101T000000
 SUMMARY:Silvesteressen in der Unterkunft
@@ -872,7 +872,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:0055627db9a67bcfc136d7da9991bdb1@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270101T000000
 DTEND;TZID=Europe/Rome:20270101T003000
 SUMMARY:🎆 Feuerwerk vom Fenster\, Balkon oder Garten aus
@@ -884,449 +884,415 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:9120107d4cded9f91163acdab10dd484@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
-SUMMARY:🇮🇹 Rom: Villa Borghese & Neujahrsparade
-DESCRIPTION:• Vormittag – Ausschlafen. Heute ist fast alles zu.\n• ca
- . 10:30 – Abfahrt. Die Busse fahren nach Feiertagsfahrplan\, also selten
- er.\n• ca. 11:30 – Spanische Treppe → Pincio-Terrasse mit Blick übe
- r die Stadt.\n• ca. 12:00 – Wasseruhr im Pincio: Die Uhr von 1867 steh
- t auf einem kleinen Teich und wird von Wasser angetrieben. Wer sieht\, wie
-  sich das Pendel bewegt?\n• danach – Villa Borghese: Spielplatz\, Pick
- nick.\n• ca. 14:00 – 🎨 Santa Maria del Popolo an der Piazza del Pop
- olo (optional): zwei Caravaggios in der Cerasi-Kapelle\, die Bekehrung des
-  Paulus mit dem riesigen Pferd und die Kreuzigung des Petrus. Am Feiertag 
- nur zwischen den Messen.\n• ca. 14:30 – Stehplatz suchen: Unser Tipp i
- st der Rand der Piazza del Popolo\, Ostseite Richtung Via del Babuino. Der
-  Platz kommt in allen Streckenangaben für dieses Jahr vor. Wird es Liora 
- zu voll: auf die ruhigere Westseite des Platzes ausweichen. Alle Stehplät
- ze\n• ca. 15:30 – Rome Parade: Marching Bands\, Cheerleader\, Fahnensc
- hwinger.\n\nWEG: 🚌 Bus 892 → Metro A bis Spagna (ca. 40–50 Min.). Z
- urück mit der Metro A ab Lepanto (Flaminio ist nach der Parade voll)\, da
- nn 892 oder Taxi.\n\n🗺️ Tagesroute in Google Maps: https://www.google
- .com/maps/dir/?api=1&origin=41.90645\,12.48292&destination=41.91137\,12.46
- 616&travelmode=walking&waypoints=41.9059\,12.4823%7C41.91175\,12.48072%7C4
- 1.9127\,12.4834%7C41.91147\,12.47655%7C41.9107\,12.4763%7C41.9104\,12.4772
- \n🚌 Anfahrt mit Bus/Metro: https://www.google.com/maps/dir/?api=1&desti
- nation=41.90645\,12.48292&travelmode=transit\n🚌 Anfahrt mit Bus/Metro: 
- https://www.google.com/maps/dir/?api=1&destination=41.90645\,12.48292&trav
- elmode=transit\n\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zei
- tplan.html#tag-1
+SUMMARY:🇮🇹 Rom: Wasseruhr\, Villa Borghese & Neujahrsparade
+DESCRIPTION:• Vormittag – 😴 Ausschlafen und gemütlich frühstücken
+ . Heute ist fast alles zu\, Picknick mitnehmen.\n• 11:10 – Bus 892 ab 
+ Bravetta/Gonzaga bis Valle Aurelia (11:18)\, dann Metro A oder Bus 490 bis
+  Flaminio. Früher: 10:20.\n• ca. 12:00 – ⏱ Wasseruhr im Pincio: Die
+  Uhr von 1867 steht auf einem kleinen Teich und wird von Wasser angetriebe
+ n.\n• ca. 12:30 – 🌲 Villa Borghese: Spielplatz\, Picknick\, toben.\
+ n• ca. 14:15 – 📍 Hinunter zum besten Paradeplatz: Piazza del Popolo
+ \, Ostseite\, Ecke Via del Babuino. Bis 14:30 Uhr in der ersten Reihe steh
+ en. Vorher noch auf die Toilette.\n• 15:30 – 🥁 Rome Parade: Marchin
+ g Bands\, Cheerleader\, Fahnenschwinger.\n• ca. 17:00 – Zurück nach H
+ ause: zu Fuß zur Metro Lepanto\, Metro A bis Valle Aurelia\, dann Bus 892
+  (z. B. 17:45).\n\nWEG: 🚌 Hin: Bus 892 bis Valle Aurelia\, dann Metro A
+  bis Flaminio. Zurück: Metro A ab Lepanto\, denn Flaminio ist nach der Pa
+ rade voll. Feiertagsfahrplan: vorher in die ATAC-App schauen.\n\n🗺️ T
+ agesroute in Google Maps: https://www.google.com/maps/dir/?api=1&origin=41
+ .9114\,12.4766&destination=41.91137\,12.46616&travelmode=walking&waypoints
+ =41.91175\,12.48072%7C41.9127\,12.4834%7C41.9104\,12.4772\n🚌 Anfahrt mi
+ t Bus/Metro: https://www.google.com/maps/dir/?api=1&destination=41.9114\,1
+ 2.4766&travelmode=transit\n\nZeitplan: https://itdevelopmenthgn.github.io/
+ ausflug/zeitplan.html#tag-1
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:7fe772bc089e8aa14a1c22b9b8992ac2@roma-con-bambini
-DTSTAMP:20261231T054508Z
+UID:d759b729579b76f10d8ca3beb5b7d270@roma-con-bambini
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270101T100000
-DTEND;TZID=Europe/Rome:20270101T103000
-SUMMARY:Ausschlafen
-DESCRIPTION:Ausschlafen. Heute ist fast alles zu.\n\nTag: Villa Borghese & 
- Neujahrsparade\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitp
- lan.html#tag-1
+DTEND;TZID=Europe/Rome:20270101T111000
+SUMMARY:😴 Ausschlafen und gemütlich frühstücken
+DESCRIPTION:😴 Ausschlafen und gemütlich frühstücken. Heute ist fast a
+ lles zu\, Picknick mitnehmen.\n\nTag: Wasseruhr\, Villa Borghese & Neujahr
+ sparade\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.htm
+ l#tag-1
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:b2bd67e2f389ef333eff17c70ba24018@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270101T103000
-DTEND;TZID=Europe/Rome:20270101T113000
-SUMMARY:Abfahrt
-DESCRIPTION:Abfahrt. Die Busse fahren nach Feiertagsfahrplan\, also seltene
- r.\n\nTag: Villa Borghese & Neujahrsparade\nZeitplan: https://itdevelopmen
- thgn.github.io/ausflug/zeitplan.html#tag-1
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:38841ab5027ae3f37003d71a47f138e6@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270101T113000
+UID:dfa35456a2ccd941740acec2b466a893@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270101T111000
 DTEND;TZID=Europe/Rome:20270101T120000
-SUMMARY:Spanische Treppe → Pincio-Terrasse mit Blick über die Stadt
-DESCRIPTION:Spanische Treppe → Pincio-Terrasse mit Blick über die Stadt.
- \n\nTag: Villa Borghese & Neujahrsparade\nZeitplan: https://itdevelopmenth
+SUMMARY:Bus 892 → Valle Aurelia → Flaminio
+DESCRIPTION:Bus 892 ab Bravetta/Gonzaga bis Valle Aurelia (11:18)\, dann Me
+ tro A oder Bus 490 bis Flaminio. Früher: 10:20.\n\nTag: Wasseruhr\, Villa
+  Borghese & Neujahrsparade\nZeitplan: https://itdevelopmenthgn.github.io/a
+ usflug/zeitplan.html#tag-1
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:3a6a7f24c7e941b1fa3310d7e5c4b2a0@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270101T120000
+DTEND;TZID=Europe/Rome:20270101T123000
+SUMMARY:⏱ Wasseruhr im Pincio
+DESCRIPTION:⏱ Wasseruhr im Pincio: Die Uhr von 1867 steht auf einem klein
+ en Teich und wird von Wasser angetrieben.\n\nTag: Wasseruhr\, Villa Borghe
+ se & Neujahrsparade\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/
+ zeitplan.html#tag-1
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc04a2c2b199f936d6f4b2a5c499e52@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270101T123000
+DTEND;TZID=Europe/Rome:20270101T141500
+SUMMARY:🌲 Villa Borghese
+DESCRIPTION:🌲 Villa Borghese: Spielplatz\, Picknick\, toben.\n\nTag: Was
+ seruhr\, Villa Borghese & Neujahrsparade\nZeitplan: https://itdevelopmenth
  gn.github.io/ausflug/zeitplan.html#tag-1
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:e268731db6cb0136e2a30bb48dbd1fd7@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270101T120000
-DTEND;TZID=Europe/Rome:20270101T124500
-SUMMARY:Wasseruhr im Pincio
-DESCRIPTION:Wasseruhr im Pincio: Die Uhr von 1867 steht auf einem kleinen T
- eich und wird von Wasser angetrieben. Wer sieht\, wie sich das Pendel bewe
- gt?\n\nTag: Villa Borghese & Neujahrsparade\nZeitplan: https://itdevelopme
- nthgn.github.io/ausflug/zeitplan.html#tag-1
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:7ca5c8b50140cc4c24c24e8f0b0bad42@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270101T124500
-DTEND;TZID=Europe/Rome:20270101T140000
-SUMMARY:Villa Borghese
-DESCRIPTION:Villa Borghese: Spielplatz\, Picknick.\n\nTag: Villa Borghese &
-  Neujahrsparade\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeit
- plan.html#tag-1
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:e914c979368bde1fa1035816e3145d87@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270101T140000
-DTEND;TZID=Europe/Rome:20270101T143000
-SUMMARY:🎨 Santa Maria del Popolo
-DESCRIPTION:🎨 Santa Maria del Popolo an der Piazza del Popolo (optional)
- : zwei Caravaggios in der Cerasi-Kapelle\, die Bekehrung des Paulus mit de
- m riesigen Pferd und die Kreuzigung des Petrus. Am Feiertag nur zwischen d
- en Messen.\n\nTag: Villa Borghese & Neujahrsparade\nZeitplan: https://itde
- velopmenthgn.github.io/ausflug/zeitplan.html#tag-1
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:485d50925aa2629114bfa82521984121@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270101T143000
+UID:4438f43fc8606bb7e7ad03ce7a9d2fc2@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270101T141500
 DTEND;TZID=Europe/Rome:20270101T153000
-SUMMARY:Rand der Piazza del Popolo
-DESCRIPTION:Stehplatz suchen: Unser Tipp ist der Rand der Piazza del Popolo
- \, Ostseite Richtung Via del Babuino. Der Platz kommt in allen Streckenang
- aben für dieses Jahr vor. Wird es Liora zu voll: auf die ruhigere Westsei
- te des Platzes ausweichen. Alle Stehplätze\n\nTag: Villa Borghese & Neuja
- hrsparade\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.h
- tml#tag-1
+SUMMARY:📍 besten Paradeplatz
+DESCRIPTION:📍 Hinunter zum besten Paradeplatz: Piazza del Popolo\, Ostse
+ ite\, Ecke Via del Babuino. Bis 14:30 Uhr in der ersten Reihe stehen. Vorh
+ er noch auf die Toilette.\n\nTag: Wasseruhr\, Villa Borghese & Neujahrspar
+ ade\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.html#ta
+ g-1
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:757d2f67534679cb2e07392c1afdd786@roma-con-bambini
-DTSTAMP:20261231T054508Z
+UID:46b8f374fea437fe9382920aa251ac3e@roma-con-bambini
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270101T153000
-DTEND;TZID=Europe/Rome:20270101T163000
-SUMMARY:Rome Parade
-DESCRIPTION:Rome Parade: Marching Bands\, Cheerleader\, Fahnenschwinger.\n\
- nTag: Villa Borghese & Neujahrsparade\nZeitplan: https://itdevelopmenthgn.
- github.io/ausflug/zeitplan.html#tag-1
+DTEND;TZID=Europe/Rome:20270101T170000
+SUMMARY:🥁 Rome Parade
+DESCRIPTION:🥁 Rome Parade: Marching Bands\, Cheerleader\, Fahnenschwinge
+ r.\n\nTag: Wasseruhr\, Villa Borghese & Neujahrsparade\nZeitplan: https://
+ itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-1
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:32b736344e8125f8539bc6807e97a50b@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270101T170000
+DTEND;TZID=Europe/Rome:20270101T180000
+SUMMARY:Zurück nach Hause: → Lepanto
+DESCRIPTION:Zurück nach Hause: zu Fuß zur Metro Lepanto\, Metro A bis Val
+ le Aurelia\, dann Bus 892 (z. B. 17:45).\n\nTag: Wasseruhr\, Villa Borghes
+ e & Neujahrsparade\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/z
+ eitplan.html#tag-1
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:50a329fe94912a13c2f2f5661f2c7e3c@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 TRANSP:TRANSPARENT
 SUMMARY:🇮🇹 Rom: Kapuzinergruft\, Mosaiken & Bummeln 🎟
 DESCRIPTION:🎟 TICKETS HEUTE:\n🎫 Ticket VOR ORT kaufen\, kein Zeitfens
- ter. Pünktlich zur Öffnung um 10 Uhr da sein.\n🎫 Ticket VOR ORT kaufe
- n\, kein Zeitfenster. Unter 18 meist frei.\n\n• ca. 8:45 – Abfahrt an 
- der Unterkunft.\n• 10:00 – ⛪ Santa Maria Immacolata an der Via Venet
- o mit der Kapuzinergruft: Kapellen\, deren Wände mit den Knochen von rund
-  3.700 Kapuzinermönchen verziert sind. Faszinierend\, aber gruselig. Wer 
- nicht mag\, wartet oben mit Liora.\n• ca. 11:15 – 15 Min. zu Fuß zum 
- Palazzo Massimo: bemalter Garten\, Bronze-Boxer\, Münzen.\n• Mittag –
-  Essen im Viertel Monti.\n• Nachmittag – Santa Maria Maggiore mit der 
- Krippe → Santa Prassede\, die Goldkapelle.\n• ca. 15:30 – 🗿 San P
- ietro in Vincoli (ca. 10 Min. durch Monti): Michelangelos Moses mit Hörne
- rn und die Ketten\, mit denen Petrus gefesselt gewesen sein soll.\n• 
- 🛒 Puffer – Bummeln in Monti oder auf der Via Nazionale\, der Wintersc
- hlussverkauf (saldi) beginnt meist Anfang Januar.\n\nWEG: 🚌 Bus 892 →
-  Irnerio → Metro A bis Barberini (ca. 35 Min.)\, 2 Min. zur Via Veneto. 
- Danach zu Fuß Richtung Termini. Zurück: Metro A ab Repubblica oder Termi
- ni bis Irnerio\, dann Bus 892.\n\n🗺️ Tagesroute in Google Maps: https
- ://www.google.com/maps/dir/?api=1&origin=41.90381\,12.48862&destination=41
- .90283\,12.49605&travelmode=walking&waypoints=41.90485\,12.48828%7C41.9014
- \,12.4987%7C41.8975\,12.4986%7C41.8963\,12.4981%7C41.89385\,12.49316%7C41.
- 8952\,12.493\n🚌 Anfahrt mit Bus/Metro: https://www.google.com/maps/dir/
- ?api=1&destination=41.90381\,12.48862&travelmode=transit\n🚌 Anfahrt mit
-  Bus/Metro: https://www.google.com/maps/dir/?api=1&destination=41.90381\,1
- 2.48862&travelmode=transit\n\nZeitplan: https://itdevelopmenthgn.github.io
- /ausflug/zeitplan.html#tag-2
+ ter. Pünktlich zur Öffnung um 10 Uhr da sein.\n\n• ca. 8:45 – Abfahr
+ t an der Unterkunft. Heute sind Regenjacken Pflicht.\n• 10:00 – 💀 S
+ anta Maria Immacolata an der Via Veneto mit der Kapuzinergruft: Kapellen\,
+  deren Wände mit den Knochen von rund 3.700 Kapuzinermönchen verziert si
+ nd. Faszinierend\, aber gruselig. Wer nicht mag\, wartet oben mit Liora.\n
+ • ca. 11:45 – ✨ Santa Prassede\, die Goldkapelle. Münzen fürs Lich
+ t mitnehmen.\n• ca. 12:15 – ⛪ Santa Maria Maggiore mit der Krippe.\n
+ • ca. 13:00 – 🍝 Mittagessen im Viertel Monti.\n• 🛒 Nachmittag 
+ – Bummeln in Monti oder auf der Via Nazionale\, der Winterschlussverkauf
+  (saldi) beginnt meist Anfang Januar. Danach früh heim.\n\nWEG: 🚌 Bus 
+ 892 bis Valle Aurelia\, dann Metro A bis Barberini\, 2 Min. zur Via Veneto
+ . Zurück: Metro A ab Repubblica oder Termini bis Valle Aurelia\, dann Bus
+  892.\n\n🗺️ Tagesroute in Google Maps: https://www.google.com/maps/di
+ r/?api=1&origin=41.90381\,12.48862&destination=41.90283\,12.49605&travelmo
+ de=walking&waypoints=41.90485\,12.48828%7C41.8963\,12.4981%7C41.8975\,12.4
+ 986%7C41.8952\,12.493\n🚌 Anfahrt mit Bus/Metro: https://www.google.com/
+ maps/dir/?api=1&destination=41.90381\,12.48862&travelmode=transit\n\nZeitp
+ lan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-2
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:d2211d882b99b778a7bfd8663e39c391@roma-con-bambini
-DTSTAMP:20261231T054508Z
+UID:3d410788548c270cdbf7d4feef28311e@roma-con-bambini
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270102T084500
 DTEND;TZID=Europe/Rome:20270102T100000
 SUMMARY:Abfahrt an der Unterkunft
-DESCRIPTION:Abfahrt an der Unterkunft.\n\nTag: Kapuzinergruft\, Mosaiken & 
- Bummeln\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.htm
- l#tag-2
+DESCRIPTION:Abfahrt an der Unterkunft. Heute sind Regenjacken Pflicht.\n\nT
+ ag: Kapuzinergruft\, Mosaiken & Bummeln\nZeitplan: https://itdevelopmenthg
+ n.github.io/ausflug/zeitplan.html#tag-2
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:b1d8f0c0cbdc2280bd0522784900e37b@roma-con-bambini
-DTSTAMP:20261231T054508Z
+UID:0629159f57d441ac93378b9bfdf559eb@roma-con-bambini
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270102T100000
-DTEND;TZID=Europe/Rome:20270102T111500
-SUMMARY:🎫 ⛪ Santa Maria Immacolata
+DTEND;TZID=Europe/Rome:20270102T114500
+SUMMARY:🎫 💀 Santa Maria Immacolata
 DESCRIPTION:🎟 TICKET: Ticket VOR ORT kaufen\, kein Zeitfenster. Pünktli
- ch zur Öffnung um 10 Uhr da sein.\n\n⛪ Santa Maria Immacolata an der Vi
- a Veneto mit der Kapuzinergruft: Kapellen\, deren Wände mit den Knochen v
- on rund 3.700 Kapuzinermönchen verziert sind. Faszinierend\, aber gruseli
- g. Wer nicht mag\, wartet oben mit Liora.\n\nTag: Kapuzinergruft\, Mosaike
- n & Bummeln\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan
- .html#tag-2
+ ch zur Öffnung um 10 Uhr da sein.\n\n💀 Santa Maria Immacolata an der V
+ ia Veneto mit der Kapuzinergruft: Kapellen\, deren Wände mit den Knochen 
+ von rund 3.700 Kapuzinermönchen verziert sind. Faszinierend\, aber grusel
+ ig. Wer nicht mag\, wartet oben mit Liora.\n\nTag: Kapuzinergruft\, Mosaik
+ en & Bummeln\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitpla
+ n.html#tag-2
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:3f69d5dcb85fd5179c9d9152dbd86027@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270102T111500
-DTEND;TZID=Europe/Rome:20270102T123000
-SUMMARY:🎫 Palazzo Massimo
-DESCRIPTION:🎟 TICKET: Ticket VOR ORT kaufen\, kein Zeitfenster. Unter 18
-  meist frei.\n\n15 Min. zu Fuß zum Palazzo Massimo: bemalter Garten\, Bro
- nze-Boxer\, Münzen.\n\nTag: Kapuzinergruft\, Mosaiken & Bummeln\nZeitplan
- : https://itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-2
+UID:da513d668c472db45fddf508bea23d18@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270102T114500
+DTEND;TZID=Europe/Rome:20270102T121500
+SUMMARY:✨ Santa Prassede
+DESCRIPTION:✨ Santa Prassede\, die Goldkapelle. Münzen fürs Licht mitne
+ hmen.\n\nTag: Kapuzinergruft\, Mosaiken & Bummeln\nZeitplan: https://itdev
+ elopmenthgn.github.io/ausflug/zeitplan.html#tag-2
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:8cb3fee515e765216b298f0de73d102d@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270102T123000
-DTEND;TZID=Europe/Rome:20270102T143000
-SUMMARY:Monti
-DESCRIPTION:Essen im Viertel Monti.\n\nTag: Kapuzinergruft\, Mosaiken & Bum
- meln\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.html#t
- ag-2
+UID:4fc33f01d4fb6d18e5d970cb5c237299@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270102T121500
+DTEND;TZID=Europe/Rome:20270102T130000
+SUMMARY:⛪ Santa Maria Maggiore
+DESCRIPTION:⛪ Santa Maria Maggiore mit der Krippe.\n\nTag: Kapuzinergruft
+ \, Mosaiken & Bummeln\nZeitplan: https://itdevelopmenthgn.github.io/ausflu
+ g/zeitplan.html#tag-2
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:0b01c5fb25d8108dab67a6f90e919518@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270102T143000
-DTEND;TZID=Europe/Rome:20270102T153000
-SUMMARY:Santa Maria Maggiore → Santa Prassede
-DESCRIPTION:Santa Maria Maggiore mit der Krippe → Santa Prassede\, die Go
- ldkapelle.\n\nTag: Kapuzinergruft\, Mosaiken & Bummeln\nZeitplan: https://
- itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-2
+UID:9fef091b47f4005b2c91bf613b128e82@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270102T130000
+DTEND;TZID=Europe/Rome:20270102T134500
+SUMMARY:🍝 Monti
+DESCRIPTION:🍝 Mittagessen im Viertel Monti.\n\nTag: Kapuzinergruft\, Mos
+ aiken & Bummeln\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeit
+ plan.html#tag-2
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:aa97f96260b754c6ecceab927a9d8012@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270102T153000
-DTEND;TZID=Europe/Rome:20270102T161500
-SUMMARY:🗿 San Pietro in Vincoli
-DESCRIPTION:🗿 San Pietro in Vincoli (ca. 10 Min. durch Monti): Michelang
- elos Moses mit Hörnern und die Ketten\, mit denen Petrus gefesselt gewese
- n sein soll.\n\nTag: Kapuzinergruft\, Mosaiken & Bummeln\nZeitplan: https:
- //itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-2
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:a5d03beeee2e880bfea12bbaea79acd7@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270102T161500
-DTEND;TZID=Europe/Rome:20270102T171500
+UID:b42c3feb77ce14bf352767ff2fef999d@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270102T134500
+DTEND;TZID=Europe/Rome:20270102T144500
 SUMMARY:Bummeln in Monti oder auf der Via Nazionale\, der Wintersc…
 DESCRIPTION:Bummeln in Monti oder auf der Via Nazionale\, der Winterschluss
- verkauf (saldi) beginnt meist Anfang Januar.\n\nTag: Kapuzinergruft\, Mosa
- iken & Bummeln\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitp
- lan.html#tag-2
+ verkauf (saldi) beginnt meist Anfang Januar. Danach früh heim.\n\nTag: Ka
+ puzinergruft\, Mosaiken & Bummeln\nZeitplan: https://itdevelopmenthgn.gith
+ ub.io/ausflug/zeitplan.html#tag-2
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:8d63d8a65fad97e91110988c7c331d86@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
-SUMMARY:🇮🇹 Rom: Aventin\, Schlüsselloch & Bocca della Verità 🎟
-DESCRIPTION:🎟 TICKETS HEUTE:\n💶 Kleine SPENDE (Bargeld).\n\n• ca. 9
- :00 – Abfahrt an der Unterkunft. Sonntags fahren die Busse seltener.\n
- • ca. 9:30 – 🐈 Largo Argentina beim Aussteigen: kurzer Blick auf di
- e Tempel und die Katzen\, dann 15 Min. zu Fuß zur Bocca della Verità.\n
- • Vormittag – Bocca della Verità → Circo Massimo → Orangengarten 
- → Schlüsselloch.\n• Nachmittag – Erster Sonntag im Monat\, da sind 
- staatliche Museen meist gratis\, aber voll. Zum Beispiel die Engelsburg. O
- der einfach Gelato.\n\nWEG: 🚌 Bus 98 bis Argentina (ca. 30 Min.)\, dann
-  15 Min. zu Fuß. Zurück genauso.\n\n🗺️ Tagesroute in Google Maps: h
- ttps://www.google.com/maps/dir/?api=1&origin=41.89532\,12.47688&destinatio
- n=41.89532\,12.47688&travelmode=walking&waypoints=41.8881\,12.4816%7C41.88
- 61\,12.4851%7C41.8846\,12.4795%7C41.8842\,12.4797%7C41.8829\,12.4787\n🚌
-  Anfahrt mit Bus/Metro: https://www.google.com/maps/dir/?api=1&destination
- =41.89532\,12.47688&travelmode=transit\n🚌 Anfahrt mit Bus/Metro: https:
- //www.google.com/maps/dir/?api=1&destination=41.89532\,12.47688&travelmode
- =transit\n\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.
+SUMMARY:🇮🇹 Rom: Katakomben\, Orangengarten & Schlüsselloch 🎟
+DESCRIPTION:🎟 TICKETS HEUTE:\n🎫 NOCH ONLINE BUCHEN: catacombesancalli
+ sto.it\, zusammen 58 € (Liora frei). Sprache der Führung beachten.\n\n
+ • 9:36 – Bus 98 ab Bravetta/Gonzaga bis Paola (9:56)\, ab Acciaioli Bu
+ s 46 (10:01) bis Piazza Venezia\, ab Ara Coeli Bus 118 (10:16) bis Catacom
+ be S. Callisto\, an 10:29. Trage statt Buggy.\n• 11:00 – ⚰️ Katako
+ mben San Callisto: ca. 40 Min. Führung durch die unterirdischen Gänge. 
+ 🎫 Noch online buchen\, zusammen 58 €. Zur Buchung\n• 11:58 – Bus 
+ 118 bis Circo Massimo/Roseto Comunale\, an 12:20. Dann ca. 480 m bergauf. 
+ Nächster: 12:17.\n• ca. 12:30 – 🍊 Orangengarten: Picknick mit Blic
+ k über Rom.\n• ca. 13:15 – 🔑 Schlüsselloch der Malteser: die Pete
+ rskuppel\, genau eingerahmt.\n• 14:10 – Zurück nach Hause: Bus 280 ab
+  Marmorata/Galvani bis Lgt. Fiorentini/Paoli\, ab Paola Bus 881 (14:38)\, 
+ an ca. 14:55.\n\nWEG: 🚌 Hin: 98 → 46 → 118. Weiter mit dem 118 bis 
+ Circo Massimo/Roseto Comunale. Zurück: 280 ab Marmorata/Galvani\, dann 88
+ 1 oder 98 ab Paola.Fahrplanzeiten\, keine Live-Daten: vor dem Losgehen in 
+ die ATAC-App schauen.\n\n🗺️ Aventin in Google Maps: https://www.googl
+ e.com/maps/dir/?api=1&origin=41.88505\,12.48526&destination=41.87911\,12.4
+ 7891&travelmode=walking&waypoints=41.8846\,12.4795%7C41.8829\,12.4787\n
+ 🚌 Anfahrt mit Bus/Metro: https://www.google.com/maps/dir/?api=1&destina
+ tion=41.85976\,12.51193&travelmode=transit\n\nZeitplan: https://itdevelopm
+ enthgn.github.io/ausflug/zeitplan.html#tag-3
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f51327da1e20a86069d70fbe9e8ed1@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270103T093600
+DTEND;TZID=Europe/Rome:20270103T110000
+SUMMARY:Bus 98 → Paola → 46
+DESCRIPTION:Bus 98 ab Bravetta/Gonzaga bis Paola (9:56)\, ab Acciaioli Bus 
+ 46 (10:01) bis Piazza Venezia\, ab Ara Coeli Bus 118 (10:16) bis Catacombe
+  S. Callisto\, an 10:29. Trage statt Buggy.\n\nTag: Katakomben\, Orangenga
+ rten & Schlüsselloch\nZeitplan: https://itdevelopmenthgn.github.io/ausflu
+ g/zeitplan.html#tag-3
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:4731d5cdcc14b52974562e6295f2eae1@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270103T110000
+DTEND;TZID=Europe/Rome:20270103T115800
+SUMMARY:🎫 ⚰️ Katakomben San Callisto
+DESCRIPTION:🎟 TICKET: NOCH ONLINE BUCHEN: catacombesancallisto.it\, zusa
+ mmen 58 € (Liora frei). Sprache der Führung beachten.\n\n⚰️ Katakom
+ ben San Callisto: ca. 40 Min. Führung durch die unterirdischen Gänge. 
+ 🎫 Noch online buchen\, zusammen 58 €. Zur Buchung\n\nTag: Katakomben\
+ , Orangengarten & Schlüsselloch\nZeitplan: https://itdevelopmenthgn.githu
+ b.io/ausflug/zeitplan.html#tag-3
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:a2a3f488f18f8fc2aa1afbae7eebdab6@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270103T115800
+DTEND;TZID=Europe/Rome:20270103T123000
+SUMMARY:Bus 118 → Circo Massimo/Roseto Comunale
+DESCRIPTION:Bus 118 bis Circo Massimo/Roseto Comunale\, an 12:20. Dann ca. 
+ 480 m bergauf. Nächster: 12:17.\n\nTag: Katakomben\, Orangengarten & Schl
+ üsselloch\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.
  html#tag-3
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:d4cad5fdfbfb1e351d54596f59ed86d5@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270103T090000
-DTEND;TZID=Europe/Rome:20270103T093000
-SUMMARY:Abfahrt an der Unterkunft
-DESCRIPTION:Abfahrt an der Unterkunft. Sonntags fahren die Busse seltener.\
- n\nTag: Aventin\, Schlüsselloch & Bocca della Verità\nZeitplan: https://
- itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-3
+UID:c3f12d7b323924db65c7109d60dd22ca@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270103T123000
+DTEND;TZID=Europe/Rome:20270103T131500
+SUMMARY:🍊 Orangengarten
+DESCRIPTION:🍊 Orangengarten: Picknick mit Blick über Rom.\n\nTag: Katak
+ omben\, Orangengarten & Schlüsselloch\nZeitplan: https://itdevelopmenthgn
+ .github.io/ausflug/zeitplan.html#tag-3
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:a6f6a164125a21e7f69d8834c10b4734@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270103T093000
-DTEND;TZID=Europe/Rome:20270103T100000
-SUMMARY:🐈 Largo Argentina
-DESCRIPTION:🐈 Largo Argentina beim Aussteigen: kurzer Blick auf die Temp
- el und die Katzen\, dann 15 Min. zu Fuß zur Bocca della Verità.\n\nTag: 
- Aventin\, Schlüsselloch & Bocca della Verità\nZeitplan: https://itdevelo
- pmenthgn.github.io/ausflug/zeitplan.html#tag-3
+UID:047a6503886208b8b6f676a50f72e14e@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270103T131500
+DTEND;TZID=Europe/Rome:20270103T141000
+SUMMARY:🔑 Schlüsselloch der Malteser
+DESCRIPTION:🔑 Schlüsselloch der Malteser: die Peterskuppel\, genau eing
+ erahmt.\n\nTag: Katakomben\, Orangengarten & Schlüsselloch\nZeitplan: htt
+ ps://itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-3
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:49c30c89069fa0f8dd4ce71092fb97fc@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270103T100000
-DTEND;TZID=Europe/Rome:20270103T143000
-SUMMARY:💶 Bocca della Verità → Circo Massimo → Orangengarten
-DESCRIPTION:🎟 TICKET: Kleine SPENDE (Bargeld).\n\nBocca della Verità 
- → Circo Massimo → Orangengarten → Schlüsselloch.\n\nTag: Aventin\, 
- Schlüsselloch & Bocca della Verità\nZeitplan: https://itdevelopmenthgn.g
- ithub.io/ausflug/zeitplan.html#tag-3
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:d793c6b186a76c3a5add4c244247a289@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270103T143000
-DTEND;TZID=Europe/Rome:20270103T153000
-SUMMARY:Erster Sonntag im Monat\, da sind staatliche Museen meist …
-DESCRIPTION:Erster Sonntag im Monat\, da sind staatliche Museen meist grati
- s\, aber voll. Zum Beispiel die Engelsburg. Oder einfach Gelato.\n\nTag: A
- ventin\, Schlüsselloch & Bocca della Verità\nZeitplan: https://itdevelop
- menthgn.github.io/ausflug/zeitplan.html#tag-3
+UID:fc0506cc02564548eeed940a95ee8153@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270103T141000
+DTEND;TZID=Europe/Rome:20270103T151000
+SUMMARY:Zurück nach Hause:
+DESCRIPTION:Zurück nach Hause: Bus 280 ab Marmorata/Galvani bis Lgt. Fiore
+ ntini/Paoli\, ab Paola Bus 881 (14:38)\, an ca. 14:55.\n\nTag: Katakomben\
+ , Orangengarten & Schlüsselloch\nZeitplan: https://itdevelopmenthgn.githu
+ b.io/ausflug/zeitplan.html#tag-3
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:e42724da2e1ed28f2627a919d7dfadb0@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
-SUMMARY:🇮🇹 Rom: Heilige Treppe\, Lateran & Villa Pamphilj
-DESCRIPTION:• 9:19 – Bus 792 ab Bravetta/Pisana ohne Umsteigen bis P.za
-  S. Giovanni in Laterano\, an ca. 10:16. Nächster: 9:36.\n• ca. 10:30 
- – 🙏 Scala Santa: die Heilige Treppe\, nur auf Knien. Daneben gibt es 
- normale Treppen. Pause von 13:30 bis 15:00.\n• ca. 11:15 – ⛪ San Gio
- vanni in Laterano: die Kathedrale des Papstes mit den zwölf Riesen-Aposte
- ln\, danach nebenan das Baptisterium.\n• ca. 12:15 – 🍕 Pizza auf di
- e Hand rund um den Lateran\, oder fürs Picknick mitnehmen.\n• 12:56 –
-  Bus 792 zurück bis Gianicolense/Casaletto\, an ca. 13:40. Früher: 12:36
- .\n• ca. 14:00 – 🌲 Villa Doria Pamphilj: Spielplatz\, Picknick\, Pi
- nien und Teich. Der Park schließt bei Sonnenuntergang (16:51).\n• 15:56
-  – Zurück nach Hause: Bus 792 ab Gianicolense/Casaletto\, an ca. 16:07.
-  Nächster: 16:15.\n• Abend – 🧳 Koffer packen\, morgen geht es nach
-  Hause.\n\nWEG: 🚌 Den ganzen Tag nur Bus 792: Bravetta/Pisana → P.za 
- S. Giovanni in Laterano → Gianicolense/Casaletto → nach Hause. Die CIS
- -Karten gelten heute noch.Fahrplanzeiten\, keine Live-Daten: vor dem Losge
- hen in die ATAC-App schauen.\n\n🗺️ Lateran in Google Maps: https://ww
- w.google.com/maps/dir/?api=1&origin=41.88665\,12.5045&destination=41.88615
- \,12.50431&travelmode=walking&waypoints=41.88712\,12.50688%7C41.88585\,12.
- 50559\n🗺️ Park in Google Maps: https://www.google.com/maps/dir/?api=1
- &origin=41.87748\,12.44146&destination=41.88397\,12.4451&travelmode=walkin
- g&waypoints=41.88069\,12.44749\n\nZeitplan: https://itdevelopmenthgn.githu
- b.io/ausflug/zeitplan.html#tag-4
+SUMMARY:🇮🇹 Rom: Villa Pamphilj\, Putzen & Packen
+DESCRIPTION:• 10:12 – Bus 792 ab Bravetta/Pisana bis Gianicolense/Casal
+ etto\, an 10:23.\n• ca. 10:40 – 🌲 Villa Doria Pamphilj: Spielplatz\
+ , Teich und Picknick unter Pinien. Noch mal richtig toben.\n• 13:20 – 
+ Zurück nach Hause: Bus 792 ab Gianicolense/Casaletto\, an 13:31.\n• ca.
+  14:00 – 🧽 Wohnung sauber machen: Küche und Kühlschrank\, Bäder\, 
+ Böden\, Müll. Jeder übernimmt ein Zimmer. Beim Gastgeber nachfragen\, w
+ as erwartet wird.\n• ca. 16:30 – 🧳 Koffer packen: Mitbringsel-Platz
+  lassen\, Ladekabel einsammeln\, unter allen Betten nachsehen.\n• Abend 
+ – 🍝 Reste-Essen\, Ausweise und Shuttle-Tickets bereitlegen\, früh in
+ s Bett.\n\nWEG: 🚌 Hin und zurück mit Bus 792: Bravetta/Pisana ↔ Gian
+ icolense/Casaletto\, ca. 11 Min. Fahrplanzeiten\, keine Live-Daten.\n\n
+ 🗺️ Tagesroute in Google Maps: https://www.google.com/maps/dir/?api=1&
+ origin=41.87748\,12.44146&destination=41.87748\,12.44146&travelmode=walkin
+ g&waypoints=41.88069\,12.44749%7C41.88397\,12.4451\n🚌 Anfahrt mit Bus/M
+ etro: https://www.google.com/maps/dir/?api=1&destination=41.87748\,12.4414
+ 6&travelmode=transit\n\nZeitplan: https://itdevelopmenthgn.github.io/ausfl
+ ug/zeitplan.html#tag-4
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:2dfb07f6067299fef4cb73d628da7eee@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270104T091900
-DTEND;TZID=Europe/Rome:20270104T103000
-SUMMARY:Bus 792 → Bravetta/Pisana
-DESCRIPTION:Bus 792 ab Bravetta/Pisana ohne Umsteigen bis P.za S. Giovanni 
- in Laterano\, an ca. 10:16. Nächster: 9:36.\n\nTag: Heilige Treppe\, Late
- ran & Villa Pamphilj\nZeitplan: https://itdevelopmenthgn.github.io/ausflug
- /zeitplan.html#tag-4
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:b6ec645322cccd6ade240ae68393e1c3@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270104T103000
-DTEND;TZID=Europe/Rome:20270104T111500
-SUMMARY:🙏 Scala Santa
-DESCRIPTION:🙏 Scala Santa: die Heilige Treppe\, nur auf Knien. Daneben g
- ibt es normale Treppen. Pause von 13:30 bis 15:00.\n\nTag: Heilige Treppe\
- , Lateran & Villa Pamphilj\nZeitplan: https://itdevelopmenthgn.github.io/a
- usflug/zeitplan.html#tag-4
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:9abceef15023901e30bc548b1973e23d@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270104T111500
-DTEND;TZID=Europe/Rome:20270104T121500
-SUMMARY:⛪ San Giovanni in Laterano → Baptisterium
-DESCRIPTION:⛪ San Giovanni in Laterano: die Kathedrale des Papstes mit de
- n zwölf Riesen-Aposteln\, danach nebenan das Baptisterium.\n\nTag: Heilig
- e Treppe\, Lateran & Villa Pamphilj\nZeitplan: https://itdevelopmenthgn.gi
- thub.io/ausflug/zeitplan.html#tag-4
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:e3a14b9e12d88ab8be9ca51e8184ccf3@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270104T121500
-DTEND;TZID=Europe/Rome:20270104T125600
-SUMMARY:🍕 Pizza auf die Hand
-DESCRIPTION:🍕 Pizza auf die Hand rund um den Lateran\, oder fürs Pickni
- ck mitnehmen.\n\nTag: Heilige Treppe\, Lateran & Villa Pamphilj\nZeitplan:
-  https://itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-4
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:8b102fab7f31a3cca30a0c69c5f9ed43@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270104T125600
-DTEND;TZID=Europe/Rome:20270104T140000
+UID:5a8f173eb9eb8d4cfc02656aa4f74303@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270104T101200
+DTEND;TZID=Europe/Rome:20270104T104000
 SUMMARY:Bus 792 → Gianicolense/Casaletto
-DESCRIPTION:Bus 792 zurück bis Gianicolense/Casaletto\, an ca. 13:40. Frü
- her: 12:36.\n\nTag: Heilige Treppe\, Lateran & Villa Pamphilj\nZeitplan: h
- ttps://itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-4
+DESCRIPTION:Bus 792 ab Bravetta/Pisana bis Gianicolense/Casaletto\, an 10:2
+ 3.\n\nTag: Villa Pamphilj\, Putzen & Packen\nZeitplan: https://itdevelopme
+ nthgn.github.io/ausflug/zeitplan.html#tag-4
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:c0da10a67eeeeb29286c10f62ab73814@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270104T140000
-DTEND;TZID=Europe/Rome:20270104T155600
+UID:8171441116882a0f92da2987012ad3c5@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270104T104000
+DTEND;TZID=Europe/Rome:20270104T132000
 SUMMARY:🌲 Villa Doria Pamphilj
-DESCRIPTION:🌲 Villa Doria Pamphilj: Spielplatz\, Picknick\, Pinien und T
- eich. Der Park schließt bei Sonnenuntergang (16:51).\n\nTag: Heilige Trep
- pe\, Lateran & Villa Pamphilj\nZeitplan: https://itdevelopmenthgn.github.i
- o/ausflug/zeitplan.html#tag-4
-LOCATION:Rom\, Italien
-END:VEVENT
-BEGIN:VEVENT
-UID:4be40750899f6495fc1f2bd07e7615a8@roma-con-bambini
-DTSTAMP:20261231T054508Z
-DTSTART;TZID=Europe/Rome:20270104T155600
-DTEND;TZID=Europe/Rome:20270104T190000
-SUMMARY:Zurück nach Hause:
-DESCRIPTION:Zurück nach Hause: Bus 792 ab Gianicolense/Casaletto\, an ca. 
- 16:07. Nächster: 16:15.\n\nTag: Heilige Treppe\, Lateran & Villa Pamphilj
+DESCRIPTION:🌲 Villa Doria Pamphilj: Spielplatz\, Teich und Picknick unte
+ r Pinien. Noch mal richtig toben.\n\nTag: Villa Pamphilj\, Putzen & Packen
  \nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-4
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
-UID:ca169fb9dc33848ba46eedce60df65e8@roma-con-bambini
-DTSTAMP:20261231T054508Z
+UID:1391b1ffce87a9d28d3fbdc9ecee5fc4@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270104T132000
+DTEND;TZID=Europe/Rome:20270104T140000
+SUMMARY:Zurück nach Hause:
+DESCRIPTION:Zurück nach Hause: Bus 792 ab Gianicolense/Casaletto\, an 13:3
+ 1.\n\nTag: Villa Pamphilj\, Putzen & Packen\nZeitplan: https://itdevelopme
+ nthgn.github.io/ausflug/zeitplan.html#tag-4
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:036d12b22639be5e9e98dd9bad9280cb@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270104T140000
+DTEND;TZID=Europe/Rome:20270104T163000
+SUMMARY:🧽 Wohnung sauber machen:
+DESCRIPTION:🧽 Wohnung sauber machen: Küche und Kühlschrank\, Bäder\, 
+ Böden\, Müll. Jeder übernimmt ein Zimmer. Beim Gastgeber nachfragen\, w
+ as erwartet wird.\n\nTag: Villa Pamphilj\, Putzen & Packen\nZeitplan: http
+ s://itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-4
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2e20ad7ee0dd77c61416c8ab613d02@roma-con-bambini
+DTSTAMP:20261231T155748Z
+DTSTART;TZID=Europe/Rome:20270104T163000
+DTEND;TZID=Europe/Rome:20270104T190000
+SUMMARY:🧳 Koffer packen:
+DESCRIPTION:🧳 Koffer packen: Mitbringsel-Platz lassen\, Ladekabel einsam
+ meln\, unter allen Betten nachsehen.\n\nTag: Villa Pamphilj\, Putzen & Pac
+ ken\nZeitplan: https://itdevelopmenthgn.github.io/ausflug/zeitplan.html#ta
+ g-4
+LOCATION:Rom\, Italien
+END:VEVENT
+BEGIN:VEVENT
+UID:d1504a8728b55baf851149ef8364c2d5@roma-con-bambini
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270104T190000
 DTEND;TZID=Europe/Rome:20270104T200000
-SUMMARY:🧳 Koffer packen\, morgen geht es nach Hause
-DESCRIPTION:🧳 Koffer packen\, morgen geht es nach Hause.\n\nTag: Heilige
-  Treppe\, Lateran & Villa Pamphilj\nZeitplan: https://itdevelopmenthgn.git
- hub.io/ausflug/zeitplan.html#tag-4
+SUMMARY:🍝 Reste-Essen\, Ausweise und Shuttle-Tickets bereitlegen\, …
+DESCRIPTION:🍝 Reste-Essen\, Ausweise und Shuttle-Tickets bereitlegen\, f
+ rüh ins Bett.\n\nTag: Villa Pamphilj\, Putzen & Packen\nZeitplan: https:/
+ /itdevelopmenthgn.github.io/ausflug/zeitplan.html#tag-4
 LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:a446373d7701dbdbd91bb7ec2644ba90@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -1359,7 +1325,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:3bff1b85af4a95d2c26b456dd1b5f4df@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T083000
 DTEND;TZID=Europe/Rome:20270105T093000
 SUMMARY:Packen\, die Koffer bleiben in der Unterkunft
@@ -1370,7 +1336,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:ca87f094d4d02a1ecd830c9bd61267f1@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T093000
 DTEND;TZID=Europe/Rome:20270105T101500
 SUMMARY:Bus ins Zentrum
@@ -1380,7 +1346,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:db2b4c17c474328e37031c4400514d2c@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T101500
 DTEND;TZID=Europe/Rome:20270105T130000
 SUMMARY:Befana-Markt → Campo de’ Fiori
@@ -1392,7 +1358,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:adf57877dfbd8b54a787dfa7285c5f6a@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T130000
 DTEND;TZID=Europe/Rome:20270105T135000
 SUMMARY:Mit Bus 98 zurück zur Unterkunft\, Gepäck holen
@@ -1403,7 +1369,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:c3cf845e99ee3051d47cedf509e713fc@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T135000
 DTEND;TZID=Europe/Rome:20270105T144000
 SUMMARY:🚶 Zu Fuß zur SIT-Haltestelle (1\,5 km)
@@ -1421,7 +1387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:51e62aca23d86dcd83cbdb4dd0ac2841@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T144000
 DTEND;TZID=Europe/Rome:20270105T152000
 SUMMARY:🎫 🚐 SIT-Shuttle zum Flughafen
@@ -1439,7 +1405,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:75beead4a7ec37da78aa2e49474a18d7@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T152000
 DTEND;TZID=Europe/Rome:20270105T162000
 SUMMARY:✈️ Am Flughafen: Koffer aufgeben
@@ -1451,7 +1417,7 @@ LOCATION:Rom\, Italien
 END:VEVENT
 BEGIN:VEVENT
 UID:8400127a46eea401dd0816dc5fcd2623@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20270105T183500
 DTEND;TZID=Europe/Rome:20270105T205000
 SUMMARY:✈️ Rückflug nach Hause (Abflug 18:35)
@@ -1466,7 +1432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb0143abb2a27943c44d6693a9f59ceb@roma-con-bambini
-DTSTAMP:20261231T054508Z
+DTSTAMP:20261231T155748Z
 DTSTART;TZID=Europe/Rome:20261226T180000
 DTEND;TZID=Europe/Rome:20261226T190000
 SUMMARY:🧳 Koffer fertig packen & Reisekleidung bereitlegen
