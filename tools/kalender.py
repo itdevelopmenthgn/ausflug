@@ -15,7 +15,7 @@ TICKETS = [
  ("29", "Ostia Antica", "🎫", "Ticket VOR ORT kaufen: ca. 18 € für Erwachsene, unter 18 meist frei, bar oder mit Karte."),
  ("2", "Santa Maria Immacolata", "🎫", "Ticket VOR ORT kaufen, kein Zeitfenster. Pünktlich zur Öffnung um 10 Uhr da sein."),
  ("28", "Kuppel", "🎫", "Optional: Ticket für die Kuppel VOR ORT an der Kasse."),
- ("3", "Katakomben", "🎫", "NOCH ONLINE BUCHEN: catacombesancallisto.it, zusammen 58 € (Liora frei). Sprache der Führung beachten."),
+ ("3", "Katakomben", "🎫", "Gebucht für 11:30 Uhr. Tickets mitnehmen, Sprache der Führung beachten."),
  ("27", "Piazza Navona", "🎫", "Bustickets: Am Flughafen für Samuel, Elana und Benjamin je 2 BIT (1,50 €) kaufen (Bus 98 hin und zurück), Papa, Mama und Mathi zahlen mit Tap&Go (kontaktlos, max. 8,50 €/Tag). Amelia und Liora fahren gratis."),
  ("27", "SIT-Shuttle", "🎫", "SIT-Shuttle: Ticket online gebucht? (13 € Hin+Rück p. P., Liora gratis) – Ticket auf dem Handy. Ab Fiumicino T3, Stallo 16, 15 Min. vorher da sein."),
  ("5", "SIT-Shuttle", "🎫", "SIT-Shuttle-Ticket (Rückfahrt) auf dem Handy bereithalten. Ab Circonvallazione Aurelia 19, 15 Min. vorher da sein."),
